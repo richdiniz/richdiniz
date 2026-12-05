@@ -1,6 +1,6 @@
 <img src="banner.png" alt="System Archive Banner" width="100%">
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=27&pause=1000&color=53F754FF&center=true&vCenter=true&width=600&lines=Oi%2C+eu+sou+Luis+Diniz👋;Desenvolvimento+web;Java+%7C+JavaScript+%7C+Linux">
+  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&amp;size=27&amp;pause=1000&amp;color=53F754FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Oi%2C+eu+sou+Luis+Diniz%F0%9F%91%8B;Desenvolvimento+web;Java+%7C+JavaScript+%7C+Linux">
 </p>
 
 💻 Estudante de **Sistemas de Informação** na Unitins.
