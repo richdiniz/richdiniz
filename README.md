@@ -1,29 +1,34 @@
-## Oi, eu sou Luis Diniz👋
+<img src="banner.png" alt="System Archive Banner" width="100%">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=27&pause=1000&color=53F754FF&center=true&vCenter=true&width=600&lines=Oi%2C+eu+sou+Luis+Diniz👋;Desenvolvimento+web;Java+%7C+JavaScript+%7C+Linux">
+</p>
 
-<!--
-**richdiniz/richdiniz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de **Sistemas de Informação** na Unitins.
+Sou apaixonado por Tecnologia no geral, busco construir minha carreira como desenvolvedor e estou a procura do meu primeiro estágio.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-💻 Estudante de Sistemas de Informação.
-Sou apaixonado por desenvolvimento de software e estou construindo minha carreira como desenvolvedor.
+| Projeto | Descrição | Saiba mais |
+| --- | --- | --- |
+| PilaTrack | Sistema de gestão financeira pessoal para controle de receitas, despesas e metas financeiras, desenvolvida com uma arquitetura full stack. (*em desenvolvimeto*)| [Acessar]() |
+| LuiX-System-Pomodoro | Aplicativo desktop de gerenciamento de tempo baseada na técnica Pomodoro, desenvolvida em Java para o auxílio na produtividade e organização das tarefas .| [Acessar](https://richdiniz.github.io/Pomodoro/) |
+| Scriptorium Phubocas | Repositório de livros digitais, desenvolvido com foco na criação de interfaces intuitivas e funcionalidades para o acesso e gerenciamento de informações. | [Acessar](https://richdiniz.github.io/ScriptoriumPhubocas/) |
+| Correio G | Portal fictício de notícias sobre o universo gamer, desenvolvido para gerar conseitos de desenvolvimento frontend, desing de interfaces e experiência do usuário. | [Acessar](https://richdiniz.github.io/primeiro-projeto/) |
 
 ## 🚀 Tecnologias
+ 
 - HTML
 - CSS
 - JavaScript
 - Java
 - Git
 - GitHub
+<br>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,java,git,github,linux" />
+  </a>
+</p>
 
 ## 📚 Atualmente estudando
 - TypeScript
@@ -32,15 +37,20 @@ Sou apaixonado por desenvolvimento de software e estou construindo minha carreir
 - UI/UX
 - Linux
 - Java Swing
-- POO
-- Banco de Dados
+- SQL
 
 ## 🎯 Objetivos
 - Construir projetos completos
 - Contribuir para projetos Open Source
 - Conseguir minha primeira oportunidade na área
-
+- Entregar soluções que ajudem as pessoas
 ## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/luis-diniz-dev/)
-<!-- -Email -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/luis-diniz-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <!--<a href="">
+    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>-->
+</p>
